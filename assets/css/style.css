@@ -381,3 +381,10 @@ p.center{clear:both}
 .poster-link:hover{transform:translateY(-2px)}
 .ios-note{text-align:center;font-size:.9rem;color:var(--muted);font-style:italic}
 @media (max-width:700px),(hover:none) and (pointer:coarse){.app-poster .qrbox{display:none}}
+
+.apps-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 40px;margin:1.2rem 0 1.8rem}
+.app-cta{display:flex;flex-direction:column;align-items:center;gap:10px}
+.app-cta .app-name{font-weight:600}
+.app-cta .qr,.apps-cta .qr-hint{display:none}
+.apps-cta .qr-hint{flex-basis:100%;text-align:center;margin:0;font-size:.85rem;opacity:.75}
+@media (min-width:900px) and (hover:hover){.app-cta .qr{display:block;width:120px;height:120px;border-radius:8px}.apps-cta .qr-hint{display:block}}
