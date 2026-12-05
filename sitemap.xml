@@ -828,4 +828,28 @@
 <url><loc>https://www.laurenaharoy.com/fr/zone-intervention/</loc>
   <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/zone-intervention/"/>
 </url>
+<url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-qui-tire-en-laisse/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-qui-tire-en-laisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/living-with-your-pet/dog-pulling-on-the-lead/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/zusammenleben/hund-zieht-an-der-leine/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/convivir-con-tu-animal/perro-que-tira-de-la-correa/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/living-with-your-pet/dog-pulling-on-the-lead/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-qui-tire-en-laisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/living-with-your-pet/dog-pulling-on-the-lead/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/zusammenleben/hund-zieht-an-der-leine/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/convivir-con-tu-animal/perro-que-tira-de-la-correa/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/zusammenleben/hund-zieht-an-der-leine/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-qui-tire-en-laisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/living-with-your-pet/dog-pulling-on-the-lead/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/zusammenleben/hund-zieht-an-der-leine/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/convivir-con-tu-animal/perro-que-tira-de-la-correa/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/convivir-con-tu-animal/perro-que-tira-de-la-correa/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-qui-tire-en-laisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/living-with-your-pet/dog-pulling-on-the-lead/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/zusammenleben/hund-zieht-an-der-leine/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/convivir-con-tu-animal/perro-que-tira-de-la-correa/"/>
+</url>
 </urlset>
