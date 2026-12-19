@@ -394,3 +394,7 @@ button.def:hover,button.def:focus-visible{color:var(--terracotta);outline:none;b
 .def-pop{max-width:min(420px,88vw);margin:auto;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--terracotta);border-radius:8px;background:var(--white);color:var(--ink);font-size:1rem;line-height:1.6;box-shadow:0 10px 30px rgba(46,32,25,.25)}
 .def-pop::backdrop{background:rgba(46,32,25,.25)}
 .def-pop strong{display:block;font-family:'Lora',serif;color:var(--chocolate);margin-bottom:4px}
+/* ---------- recherche ---------- */
+.search-link{display:inline-flex;align-items:center;color:#e9dccd;padding:4px 6px;border-radius:4px;margin-right:4px}
+.search-link:hover{background:rgba(255,255,255,.12);color:#fff}
+#search{--pagefind-ui-primary:var(--terracotta);--pagefind-ui-text:var(--ink);--pagefind-ui-background:var(--white);--pagefind-ui-border:var(--line);--pagefind-ui-tag:var(--cream-deep);--pagefind-ui-border-radius:8px;--pagefind-ui-font:'Roboto',system-ui,sans-serif;margin:24px 0 40px}
