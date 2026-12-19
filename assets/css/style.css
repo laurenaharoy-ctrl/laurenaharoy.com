@@ -389,8 +389,8 @@ p.center{clear:both}
 .apps-cta .qr-hint{flex-basis:100%;text-align:center;margin:0;font-size:.85rem;opacity:.75}
 @media (min-width:900px) and (hover:hover){.app-cta .qr{display:block;width:120px;height:120px;border-radius:8px}.apps-cta .qr-hint{display:block}}
 /* ---------- définitions (popover) ---------- */
-button.def{all:unset;display:inline;white-space:normal;cursor:pointer;color:inherit;border-bottom:1px dotted var(--terracotta);text-decoration:none}
-button.def:hover,button.def:focus-visible{color:var(--terracotta);outline:none;border-bottom-style:solid}
+button.def{all:unset;display:inline;white-space:normal;cursor:pointer;color:#1f5fa8;font-weight:500;border-bottom:1px dotted #1f5fa8;text-decoration:none}
+button.def:hover,button.def:focus-visible{color:#174a85;outline:none;border-bottom-style:solid}
 .def-pop{max-width:min(420px,88vw);margin:auto;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--terracotta);border-radius:8px;background:var(--white);color:var(--ink);font-size:1rem;line-height:1.6;box-shadow:0 10px 30px rgba(46,32,25,.25)}
 .def-pop::backdrop{background:rgba(46,32,25,.25)}
 .def-pop strong{display:block;font-family:'Lora',serif;color:var(--chocolate);margin-bottom:4px}
