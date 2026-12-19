@@ -114,7 +114,7 @@
   },
   en:{
     ui:{title:"Which Bach flower for my companion?",
-        sub:"Tick everything that applies to your dog or cat, answer a few short questions, and discover the Bach flowers most closely linked to their situation.",
+        sub:"Check everything that applies to your dog or cat, answer a few short questions, and discover the Bach flowers most closely linked to their situation.",
         step1:"Step 1", q1:"Which behaviors do you notice in your pet?", multi:"(several answers possible)",
         cont:"See the questions", back:"← Go back", res:"Result", restart:"Start again",
         qof:"Question {n} of {t}", many:"The flowers most closely linked to your pet's situation:", one:"The flower most closely linked to your pet's situation:",
