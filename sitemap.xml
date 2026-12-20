@@ -1192,10 +1192,8 @@
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/pourquoi-mon-chien-tourne-en-rond-avant-de-se-coucher/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-se-roule-dans-les-excrements/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-mange-des-excrements/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/staffordshire-bull-terrier/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bouledogue-anglais/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/american-bulldog/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/berger-malinois/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bull-terrier/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/cocker-anglais/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/cocker-americain/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1442,5 +1440,53 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/cavalier-king-charles-spaniel/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/cavalier-king-charles-spaniel/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/cavalier-king-charles/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/staffordshire-bull-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/staffordshire-bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/staffordshire-bull-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/staffordshire-bull-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/staffordshire-bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/staffordshire-bull-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/staffordshire-bullterrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/staffordshire-bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/staffordshire-bull-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/staffordshire-bull-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/staffordshire-bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/staffordshire-bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/staffordshire-bull-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/berger-malinois/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/belgian-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/malinois/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-belga-malinois/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/belgian-malinois/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/belgian-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/malinois/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-belga-malinois/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/malinois/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/belgian-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/malinois/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-belga-malinois/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/pastor-belga-malinois/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/belgian-malinois/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/malinois/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-belga-malinois/"/>
 </url>
 </urlset>
