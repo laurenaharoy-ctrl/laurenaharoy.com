@@ -1201,8 +1201,6 @@
 <url><loc>https://www.laurenaharoy.com/fr/races/berger-blanc-suisse/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/border-collie/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/husky-siberien/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/troubles-du-comportement/hyperactivite-hsha/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/troubles-du-comportement/troubles-de-la-socialisation/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bouvier-bernois/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/dalmatien/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/patou/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1488,5 +1486,53 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/belgian-malinois/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/malinois/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-belga-malinois/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/troubles-du-comportement/hyperactivite-hsha/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/hyperactivite-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/hyperactivity-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/hyperaktivitaet-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/hiperactividad-hsha/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/behavior-problems/hyperactivity-hsha/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/hyperactivite-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/hyperactivity-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/hyperaktivitaet-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/hiperactividad-hsha/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/verhaltensprobleme/hyperaktivitaet-hsha/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/hyperactivite-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/hyperactivity-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/hyperaktivitaet-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/hiperactividad-hsha/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/problemas-de-conducta/hiperactividad-hsha/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/hyperactivite-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/hyperactivity-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/hyperaktivitaet-hsha/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/hiperactividad-hsha/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/troubles-du-comportement/troubles-de-la-socialisation/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/troubles-de-la-socialisation/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/socialization-problems/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/sozialisierungsstoerungen/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/trastornos-de-socializacion/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/behavior-problems/socialization-problems/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/troubles-de-la-socialisation/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/socialization-problems/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/sozialisierungsstoerungen/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/trastornos-de-socializacion/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/verhaltensprobleme/sozialisierungsstoerungen/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/troubles-de-la-socialisation/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/socialization-problems/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/sozialisierungsstoerungen/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/trastornos-de-socializacion/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/problemas-de-conducta/trastornos-de-socializacion/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/troubles-du-comportement/troubles-de-la-socialisation/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/behavior-problems/socialization-problems/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/verhaltensprobleme/sozialisierungsstoerungen/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/problemas-de-conducta/trastornos-de-socializacion/"/>
 </url>
 </urlset>
