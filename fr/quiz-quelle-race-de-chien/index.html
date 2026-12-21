@@ -142,7 +142,7 @@ if(A[2]==3)h+='<p class="qz-note"><strong>Bon à savoir :</strong> aucun chien n
 h+='<h3>Deux autres races qui pourraient vous convenir</h3><div class="qz-more">'+o.map(function(r){return '<a href="/fr/races/'+r.s+'/"><img src="'+r.mini+'" alt="" loading="lazy"><span>'+r.n+'</span></a>'}).join('')+'</div>';
 h+='<p>Ce quiz donne des pistes, pas un verdict : chaque chien a aussi son propre caractère. Un chien de refuge adulte, dont on connaît déjà le tempérament, peut aussi être un excellent choix. Voir <a href="/fr/bien-vivre-avec-son-animal/adopter-un-chien/">adopter un chien de refuge, de l\'étranger ou des îles</a>.</p>';
 h+='<aside class="hesite"><p><strong>Vous hésitez avant d\'adopter ?</strong> Je vous aide à savoir si cette race correspond vraiment à votre mode de vie, et à bien préparer son arrivée. <a href="/fr/consultation-tarifs/">Consultation et tarifs</a>.</p></aside>';
-var rb=document.getElementById('qzres');rb.innerHTML=h;rb.classList.add('on');
+h+='<p>Vous avez plutôt envie d\'un chat ? Faites le <a href="/fr/quiz-quelle-race-de-chat/">quiz : quelle race de chat est faite pour vous ?</a></p>';var rb=document.getElementById('qzres');rb.innerHTML=h;rb.classList.add('on');
 rb.querySelector('.qz-again').onclick=function(){A=[];rb.classList.remove('on');go(0)};
 rb.querySelector('.qz-dl').onclick=function(){dl(t)}}
 function dl(t){var c=document.createElement('canvas');c.width=1080;c.height=1350;var x=c.getContext('2d'),im=new Image();
