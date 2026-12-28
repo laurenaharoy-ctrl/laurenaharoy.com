@@ -1204,7 +1204,6 @@
 <url><loc>https://www.laurenaharoy.com/fr/races/cane-corso/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/dogue-de-bordeaux/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/spitz-nain/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/berger-des-shetland/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/</loc><lastmod>2026-12-20</lastmod>
   <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/"/>
@@ -1638,10 +1637,7 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/caniche/"/>
 </url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bouvier-des-flandres/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/saint-bernard/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/sacre-de-birmanie/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/chat-europeen/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chiens/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chats/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/scottish-fold/</loc><lastmod>2026-12-19</lastmod></url>
@@ -2487,5 +2483,101 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/chartreux/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/kartaeuser/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/cartujo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/chat-europeen/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chat-europeen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/european-shorthair/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/europaeisch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/europeo-de-pelo-corto/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/european-shorthair/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chat-europeen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/european-shorthair/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/europaeisch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/europeo-de-pelo-corto/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/europaeisch-kurzhaar/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chat-europeen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/european-shorthair/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/europaeisch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/europeo-de-pelo-corto/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/europeo-de-pelo-corto/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chat-europeen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/european-shorthair/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/europaeisch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/europeo-de-pelo-corto/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/sacre-de-birmanie/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sacre-de-birmanie/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/birman/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/heilige-birma/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sagrado-de-birmania/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/birman/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sacre-de-birmanie/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/birman/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/heilige-birma/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sagrado-de-birmania/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/heilige-birma/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sacre-de-birmanie/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/birman/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/heilige-birma/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sagrado-de-birmania/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/sagrado-de-birmania/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sacre-de-birmanie/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/birman/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/heilige-birma/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sagrado-de-birmania/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/saint-bernard/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bernhardiner/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/san-bernardo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/saint-bernard/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bernhardiner/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/san-bernardo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/bernhardiner/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bernhardiner/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/san-bernardo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/san-bernardo/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/saint-bernard/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bernhardiner/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/san-bernardo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/berger-des-shetland/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-des-shetland/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shetland-sheepdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sheltie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-de-shetland/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/shetland-sheepdog/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-des-shetland/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shetland-sheepdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sheltie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-de-shetland/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/sheltie/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-des-shetland/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shetland-sheepdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sheltie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-de-shetland/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/pastor-de-shetland/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-des-shetland/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shetland-sheepdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sheltie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-de-shetland/"/>
 </url>
 </urlset>
