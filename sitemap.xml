@@ -1193,14 +1193,10 @@
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-se-roule-dans-les-excrements/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-mange-des-excrements/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bull-terrier/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/cocker-americain/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/berger-blanc-suisse/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bouvier-bernois/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/dalmatien/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/patou/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bobtail/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/colley/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/matin-de-naples/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/cane-corso/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/dogue-de-bordeaux/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/spitz-nain/</loc><lastmod>2026-12-19</lastmod></url>
@@ -2579,5 +2575,101 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shetland-sheepdog/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sheltie/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-de-shetland/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/colley/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/colley/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/rough-collie/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/collie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/collie/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/rough-collie/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/colley/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/rough-collie/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/collie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/collie/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/collie/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/colley/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/rough-collie/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/collie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/collie/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/collie/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/colley/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/rough-collie/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/collie/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/collie/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/matin-de-naples/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/matin-de-naples/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/neapolitan-mastiff/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/mastino-napoletano/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/mastin-napolitano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/neapolitan-mastiff/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/matin-de-naples/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/neapolitan-mastiff/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/mastino-napoletano/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/mastin-napolitano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/mastino-napoletano/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/matin-de-naples/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/neapolitan-mastiff/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/mastino-napoletano/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/mastin-napolitano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/mastin-napolitano/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/matin-de-naples/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/neapolitan-mastiff/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/mastino-napoletano/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/mastin-napolitano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/cocker-americain/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/cocker-americain/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/american-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/amerikanischer-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/cocker-americano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/american-cocker-spaniel/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/cocker-americain/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/american-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/amerikanischer-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/cocker-americano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/amerikanischer-cocker-spaniel/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/cocker-americain/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/american-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/amerikanischer-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/cocker-americano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/cocker-americano/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/cocker-americain/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/american-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/amerikanischer-cocker-spaniel/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/cocker-americano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/berger-blanc-suisse/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-blanc-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/white-swiss-shepherd/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/weisser-schweizer-schaeferhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-blanco-suizo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/white-swiss-shepherd/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-blanc-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/white-swiss-shepherd/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/weisser-schweizer-schaeferhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-blanco-suizo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/weisser-schweizer-schaeferhund/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-blanc-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/white-swiss-shepherd/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/weisser-schweizer-schaeferhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-blanco-suizo/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/pastor-blanco-suizo/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/berger-blanc-suisse/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/white-swiss-shepherd/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/weisser-schweizer-schaeferhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/pastor-blanco-suizo/"/>
 </url>
 </urlset>
