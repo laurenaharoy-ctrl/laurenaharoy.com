@@ -1627,15 +1627,11 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/caniche/"/>
 </url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bouvier-des-flandres/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chiens/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chats/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/comment-nourrir-son-chat/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/comment-nourrir-son-chien/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/protection-des-ressources/</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/braque-allemand/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/border-terrier/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/chien-d-eau-espagnol/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/adopter-un-chien/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/adopter-un-chat/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chien/</loc><lastmod>2026-12-21</lastmod></url>
@@ -3039,5 +3035,101 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/old-english-sheepdog/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bobtail/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bobtail/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/border-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/border-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/border-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/border-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/border-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/border-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/border-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/border-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/border-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/braque-allemand/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/braque-allemand/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/german-shorthaired-pointer/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/deutsch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/braco-aleman/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/german-shorthaired-pointer/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/braque-allemand/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/german-shorthaired-pointer/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/deutsch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/braco-aleman/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/deutsch-kurzhaar/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/braque-allemand/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/german-shorthaired-pointer/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/deutsch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/braco-aleman/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/braco-aleman/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/braque-allemand/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/german-shorthaired-pointer/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/deutsch-kurzhaar/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/braco-aleman/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/chien-d-eau-espagnol/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-d-eau-espagnol/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/spanish-water-dog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/spanischer-wasserhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-de-agua-espanol/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/spanish-water-dog/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-d-eau-espagnol/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/spanish-water-dog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/spanischer-wasserhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-de-agua-espanol/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/spanischer-wasserhund/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-d-eau-espagnol/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/spanish-water-dog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/spanischer-wasserhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-de-agua-espanol/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/perro-de-agua-espanol/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-d-eau-espagnol/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/spanish-water-dog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/spanischer-wasserhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-de-agua-espanol/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/czechoslovakian-wolfdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/tschechoslowakischer-wolfhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-lobo-checoslovaco/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/czechoslovakian-wolfdog/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/czechoslovakian-wolfdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/tschechoslowakischer-wolfhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-lobo-checoslovaco/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/tschechoslowakischer-wolfhund/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/czechoslovakian-wolfdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/tschechoslowakischer-wolfhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-lobo-checoslovaco/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/perro-lobo-checoslovaco/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/czechoslovakian-wolfdog/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/tschechoslowakischer-wolfhund/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/perro-lobo-checoslovaco/"/>
 </url>
 </urlset>
