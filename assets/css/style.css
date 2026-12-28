@@ -413,3 +413,7 @@ button.def:hover,button.def:focus-visible{color:#174a85;outline:none;border-bott
 .bref tr:nth-child(5) th{background:#E3EBD9;color:#4F6340}
 .bref tr:nth-child(6) th{background:#F6DCD4;color:#8E3B2D}
 @media(max-width:520px){.bref th{width:40%}.bref th,.bref td{padding:9px 12px}}
+.encart{margin:32px 0;padding:20px 24px}
+.encart h2{margin-top:0;color:var(--chocolate)}
+.encart ul{margin:.6em 0 .8em 1.2em}
+.encart p{margin:.6em 0}
