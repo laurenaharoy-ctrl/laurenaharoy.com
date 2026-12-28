@@ -1622,8 +1622,6 @@
 </url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chiens/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chats/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chien/</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chat/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/cocker-anglais/</loc><lastmod>2026-12-20</lastmod>
   <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/cocker-anglais/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/english-cocker-spaniel/"/>
@@ -3442,6 +3440,62 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/living-with-your-pet/dog-suckling-blanket-cat-kneading/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/zusammenleben/hund-nuckelt-katze-tritt-milch/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/convivir-con-tu-animal/perro-chupa-manta-gato-amasa/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chien/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-dog-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-hunderasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-perro/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/quiz-which-dog-breed/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-dog-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-hunderasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-perro/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/quiz-welche-hunderasse/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-dog-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-hunderasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-perro/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/test-que-raza-de-perro/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-dog-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-hunderasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-perro/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chat/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chat/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-cat-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-katzenrasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-gato/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/quiz-which-cat-breed/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chat/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-cat-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-katzenrasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-gato/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/quiz-welche-katzenrasse/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chat/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-cat-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-katzenrasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-gato/"/>
+  <lastmod>2026-12-28</lastmod>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/test-que-raza-de-gato/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/quiz-quelle-race-de-chat/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/quiz-which-cat-breed/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/quiz-welche-katzenrasse/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/test-que-raza-de-gato/"/>
   <lastmod>2026-12-28</lastmod>
 </url>
 </urlset>
