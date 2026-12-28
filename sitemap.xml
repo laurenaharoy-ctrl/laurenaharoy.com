@@ -1192,7 +1192,6 @@
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/pourquoi-mon-chien-tourne-en-rond-avant-de-se-coucher/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-se-roule-dans-les-excrements/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/chien-mange-des-excrements/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/bull-terrier/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/patou/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bobtail/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/spitz-nain/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1642,10 +1641,7 @@
 <url><loc>https://www.laurenaharoy.com/fr/races/chat-ecaille-de-tortue/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/angora-turc/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/devon-rex/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/savannah/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/siberien/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/braque-allemand/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/havanais/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/border-terrier/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chien-d-eau-espagnol/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/bien-vivre-avec-son-animal/adopter-un-chien/</loc><lastmod>2026-12-21</lastmod></url>
@@ -2763,5 +2759,101 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/dalmatian/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/dalmatiner/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/dalmata/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/savannah/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/savannah/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/savannah/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/savannah/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/savannah/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/savannah/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/savannah/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/savannah/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/savannah/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/siberien/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siberien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siberian-cat/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sibirische-katze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/gato-siberiano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/siberian-cat/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siberien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siberian-cat/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sibirische-katze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/gato-siberiano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/sibirische-katze/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siberien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siberian-cat/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sibirische-katze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/gato-siberiano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/gato-siberiano/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siberien/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siberian-cat/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sibirische-katze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/gato-siberiano/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/havanais/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/havanais/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/havanese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/havaneser/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bichon-habanero/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/havanese/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/havanais/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/havanese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/havaneser/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bichon-habanero/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/havaneser/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/havanais/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/havanese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/havaneser/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bichon-habanero/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/bichon-habanero/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/havanais/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/havanese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/havaneser/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bichon-habanero/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/bull-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bull-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/bull-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bull-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/bullterrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bull-terrier/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/bull-terrier/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/bull-terrier/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bullterrier/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bull-terrier/"/>
 </url>
 </urlset>
