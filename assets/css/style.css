@@ -417,3 +417,14 @@ button.def:hover,button.def:focus-visible{color:#174a85;outline:none;border-bott
 .encart h2{margin-top:0;color:var(--chocolate)}
 .encart ul{margin:.6em 0 .8em 1.2em}
 .encart p{margin:.6em 0}
+
+/* auteur + avis */
+.auteur{display:flex;gap:16px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:28px 0}
+.auteur img{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none}
+.auteur strong{display:block;font-family:'Lora',serif;color:var(--chocolate);margin-bottom:4px}
+.auteur p{margin:0 0 .4rem}.auteur p:last-child{margin:0}
+.avis{margin:32px 0}
+.avis .note{font-weight:600}.avis .etoiles{color:#F4B400;letter-spacing:2px;margin-right:6px}
+.avis blockquote{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--terracotta);border-radius:6px;margin:14px 0;padding:14px 18px}
+.avis blockquote p{margin:0 0 6px;font-style:italic}.avis blockquote footer{color:var(--muted);font-size:.92rem}
+.avis-btns{display:flex;flex-wrap:wrap;gap:12px}.btn-light{background:var(--cream-deep)!important;color:var(--ink)!important}
