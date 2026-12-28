@@ -1207,7 +1207,6 @@
 <url><loc>https://www.laurenaharoy.com/fr/races/matin-de-naples/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/cane-corso/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/dogue-de-bordeaux/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/shih-tzu/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/bichon-maltais/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/spitz-nain/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/coton-de-tulear/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1655,13 +1654,10 @@
 <url><loc>https://www.laurenaharoy.com/fr/races/chien-loup-tchecoslovaque/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/sacre-de-birmanie/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chat-europeen/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/siamois/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/thai/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/persan/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chartreux/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chiens/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chats/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://www.laurenaharoy.com/fr/races/sphynx/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/chat-des-forets-norvegiennes/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/scottish-fold/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://www.laurenaharoy.com/fr/races/abyssin/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1935,5 +1931,101 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/bengal/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/bengal/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/bengali/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/siamois/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siamois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siamese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/siamkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/siames/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/siamese/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siamois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siamese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/siamkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/siames/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/siamkatze/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siamois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siamese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/siamkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/siames/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/siames/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/siamois/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/siamese/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/siamkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/siames/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/persan/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/persan/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/persian/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/perserkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/persa/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/persian/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/persan/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/persian/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/perserkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/persa/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/perserkatze/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/persan/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/persian/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/perserkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/persa/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/persa/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/persan/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/persian/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/perserkatze/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/persa/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/sphynx/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sphynx/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/sphynx/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sphynx/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/sphynx/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sphynx/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/sphynx/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/sphynx/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/sphynx/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/fr/races/shih-tzu/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/shih-tzu/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/en/breeds/shih-tzu/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/shih-tzu/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/de/rassen/shih-tzu/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/shih-tzu/"/>
+</url>
+<url><loc>https://www.laurenaharoy.com/es/razas/shih-tzu/</loc><lastmod>2026-12-20</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.laurenaharoy.com/fr/races/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.laurenaharoy.com/en/breeds/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://www.laurenaharoy.com/de/rassen/shih-tzu/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.laurenaharoy.com/es/razas/shih-tzu/"/>
 </url>
 </urlset>
